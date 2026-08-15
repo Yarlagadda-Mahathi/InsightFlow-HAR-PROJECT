@@ -1,4 +1,3 @@
-# HAR PROJECT
 # InsightFlow — Human Activity Recognition Project
 
 InsightFlow is a computer vision project focused on recognizing human activities from visual data. The system classifies 15 everyday activities, including calling, cycling, dancing, running, sleeping, and using a laptop.
